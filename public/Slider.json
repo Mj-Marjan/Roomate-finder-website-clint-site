@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "ঢাকায় রুমমেট খুঁজুন",
+    "description": "আপনার পরবর্তী ঘরছাড়া বন্ধু খুঁজুন সহজে ও দ্রুত।",
+    "image": "https://i.ibb.co/Rpk4q5y1/pexels-ferdous-10969052.jpg",
+    "btnText": "এখনই দেখুন",
+    "link": "/allData"
+  },
+  {
+    "id": 2,
+    "title": "আপনারা কি জন্য আমাদের সাইট ব্যবহার করবেন",
+    "description": "আমাদের সাইটের সকল সুবিধা বিস্তারিত দেওয়া হয়েছে",
+    "image": "https://i.ibb.co/mCrg2v6V/pexels-cottonbro-5077049.jpg",
+    "btnText": "সুবিধা দেখুন",
+    "link": "/benefits"
+  },
+  {
+    "id": 3,
+    "title": "সেফ ও সিকিউর",
+    "description": "যাচাইকৃত ইউজার এবং ২৪/৭ সাপোর্ট।",
+    "image": "https://i.ibb.co/wrLZ5vgz/pexels-pixabay-60504.jpg",
+    "btnText": "আরও জানুন",
+    "link": "https://www.programming-hero.com/"
+  },
+  {
+    "id": 4,
+    "title": "ইমার্জেন্সি হেল্পলাইন",
+    "description": "যোগাযোগ করুন জরুরি সহায়তার জন্য যে কোনো সময়।",
+    "image": "https://i.ibb.co/ZzqjmS68/pexels-mikhail-nilov-7682340.jpg",
+    "btnText": "কাস্ট সাপোর্ট",
+    "link": "/terms"
+  }
+]

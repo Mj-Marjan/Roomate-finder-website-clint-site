@@ -1,0 +1,47 @@
+[
+  {
+    "icon": "🔐",
+    "title": "Secure & Verified Roommates",
+    "description": "Every profile is manually verified for authenticity and safety."
+  },
+  {
+    "icon": "🎯",
+    "title": "Filter by Lifestyle & Budget",
+    "description": "Customize your search by habits, preferences, and monthly rent."
+  },
+  {
+    "icon": "⏰",
+    "title": "24/7 Support",
+    "description": "Our support team is always here to assist you, day or night."
+  },
+  {
+    "icon": "⚡",
+    "title": "Easy Profile Setup",
+    "description": "Create your profile in minutes and start your roommate search."
+  },
+  {
+    "icon": "🌐",
+    "title": "Location-Based Suggestions",
+    "description": "Find roommates in your preferred area using location filters."
+  },
+  {
+    "icon": "❤️",
+    "title": "Like & Save Favorites",
+    "description": "Like listings and come back to them later, all in one click."
+  },
+  {
+    "icon": "🔎",
+    "title": "Smart Matching Algorithm",
+    "description": "We suggest matches based on shared interests and preferences."
+  },
+  {
+    "icon": "📱",
+    "title": "Mobile Friendly Design",
+    "description": "Use the site from any device, anywhere, anytime."
+  },
+   {
+    "icon": "🧭",
+    "title": "User Journey Tracking",
+    "description": "Easily resume your search with history-based suggestions."
+  }
+]
